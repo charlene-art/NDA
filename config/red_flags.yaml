@@ -1,0 +1,24 @@
+rules:
+  - id: perpetual_term
+    description: Perpetual confidentiality obligations without clear carve-outs.
+    pattern: "(in perpetuity|perpetual(ly)?|forever)"
+
+  - id: broad_non_compete
+    description: Overly broad non-compete language.
+    pattern: "non[- ]compete"
+
+  - id: injunctive_relief_one_sided
+    description: One-sided injunctive relief rights.
+    pattern: "injunctive relief"
+
+  - id: unilateral_assignment
+    description: Unilateral assignment rights by one party.
+    pattern: "assign(?:ment)?\\s+(?:this\\s+)?agreement\\s+without\\s+consent"
+
+  - id: no_residuals_clause
+    description: Residuals clause absent where expected (heuristic trigger phrase).
+    pattern: "no residuals|residuals are prohibited"
+
+  - id: broad_ip_grant
+    description: Language that may transfer or broadly grant IP ownership.
+    pattern: "irrevocable\\s+worldwide\\s+license|assigns?\\s+all\\s+right\\s+title\\s+and\\s+interest"
