@@ -1,0 +1,19 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local secrets and runtime artifacts
+.env
+token.json
+credentials.json
+
+# Workflow outputs
+data/downloads/
+data/autofilled/
+data/reports/
